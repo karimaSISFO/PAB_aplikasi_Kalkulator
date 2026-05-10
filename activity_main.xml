@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator Sederhana"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/edtAngka1"
+        android:layout_width="247dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:hint="Masukkan Angka Pertama"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/edtAngka2"
+        android:layout_width="249dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:hint="Masukkan Angka Kedua"
+        android:inputType="numberDecimal" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbTambah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tambah (+)"/>
+
+        <RadioButton
+            android:id="@+id/rbKurang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kurang (-)"/>
+
+        <RadioButton
+            android:id="@+id/rbKali"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kali (×)"/>
+
+        <RadioButton
+            android:id="@+id/rbBagi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bagi (÷)"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/txtHasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hasil : 0"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="234dp"
+        android:layout_height="wrap_content"
+        android:text="CLEAR / RESET" />
+
+</LinearLayout>
